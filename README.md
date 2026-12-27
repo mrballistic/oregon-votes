@@ -27,8 +27,20 @@ make build      # write the site to web/dist
 make check      # lint, types, tests and browser tests; run `make fixtures` first
 ```
 
-Three precinct files have to be saved by hand first, because Harvard Dataverse only lets a person
-download them. `make data` stops and names each missing file, where to get it and where to put it.
+### Precinct maps are not in this repo
+
+They are licensed for non-commercial use, so get them from the people who made them. Harvard Dataverse
+only lets a person download, so save its three files by hand before running `make data`:
+
+| Election | Made by | Get it from | Save it as |
+|---|---|---|---|
+| November 2016 | Voting and Election Science Team | [doi.org/10.7910/DVN/NH5S2I](https://doi.org/10.7910/DVN/NH5S2I), the Oregon zip | `data/raw/S2/or_2016.zip` |
+| November 2018 | Voting and Election Science Team | [doi.org/10.7910/DVN/UBKYRU](https://doi.org/10.7910/DVN/UBKYRU), the Oregon zip | `data/raw/S2/or_2018.zip` |
+| November 2020 | Voting and Election Science Team | [doi.org/10.7910/DVN/K7760H](https://doi.org/10.7910/DVN/K7760H), the Oregon zip | `data/raw/S2/or_2020.zip` |
+| November 2024 | The New York Times | [nytimes/presidential-precinct-map-2024](https://github.com/nytimes/presidential-precinct-map-2024) | Nothing to do: `make data` downloads it |
+
+If a file is missing, `make data` stops and names it. Git ignores the whole `data` folder, including
+the maps built from these files. Keep it that way.
 
 `make data` runs `fetch`, `normalize`, `geo`, `allocate`, `metrics`, `validate` and `publish`
 in order. Each is also a command, for example `cd pipeline && uv run orvotes validate`.
@@ -70,8 +82,8 @@ environment with the secrets `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`, `DEPLOY_HOS
 | US Census Bureau | All other district plans, counties, the shoreline, city names and locations |
 | OpenElections | A cross-check on county results. Nothing on the site comes from it |
 
-The New York Times data is licensed for non-commercial use only, and its terms pass to anyone who
-reuses it. See the Terms page of the site.
+The precinct maps are licensed for non-commercial use only, with credit, and those terms pass to anyone
+who reuses them. See the Terms page of the site.
 
 ## Know before you cite
 

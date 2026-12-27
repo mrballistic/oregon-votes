@@ -23,7 +23,8 @@ Links restore a view. Explore reads `e` (election), `c` (contest), `g` (`county`
 ## Before you cite a number
 
 - Each precinct map has its own lines. Precinct ids from different elections do not match, even when the numbers do.
-- The 2024 precinct map has President only, and counts everyone but Harris and Trump as "All other candidates". It comes from The New York Times, for non-commercial use with credit.
+- The 2024 precinct map has President only, and counts everyone but Harris and Trump as "All other candidates". It comes from The New York Times.
+- All four precinct maps are for non-commercial use with credit: the Voting and Election Science Team for 2016, 2018 and 2020, and The New York Times for 2024.
 - House districts in county files count only the part of the county inside the district.
 - District figures are estimates of a statewide race inside district lines, not the results of the district's own election. Votes in a split precinct are divided by land area.
 - Say "unofficial" and link to the page you used.

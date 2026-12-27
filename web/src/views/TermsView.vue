@@ -15,7 +15,7 @@ import TextPage from '@/components/TextPage.vue'
     <section>
       <h2>Using what you find</h2>
       <p>You’re welcome to view, link to, quote and cite this site, and to download its tables and data files. Please call the figures unofficial, and link to the page you used. The underlying records belong to the sources listed on Sources and methods, whose own terms still apply.</p>
-      <p><strong>The 2024 precinct map is for non-commercial use only.</strong> Its votes and shapes come from <a href="https://github.com/nytimes/presidential-precinct-map-2024">The New York Times</a>, under its Computational Use of Data Agreement for non-commercial use. If you reuse them, credit The New York Times and pass the same terms on.</p>
+      <p><strong>The precinct maps are for non-commercial use only.</strong> The votes and shapes for 2016, 2018 and 2020 come from the <a href="https://dataverse.harvard.edu/dataverse/electionscience">Voting and Election Science Team</a>. Those for 2024 come from <a href="https://github.com/nytimes/presidential-precinct-map-2024">The New York Times</a>, under its Computational Use of Data Agreement for non-commercial use. If you reuse them, credit whoever made them and pass the same terms on.</p>
       <p>The site’s design, text and code are © Todd Greco.</p>
     </section>
 
