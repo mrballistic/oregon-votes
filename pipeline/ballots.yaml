@@ -1,0 +1,569 @@
+# Who was on each ballot, in the column order of the state's abstract of votes. General and
+# special elections give each candidate's party; in a primary, everyone in a race is running
+# in the party named after the contest. The abstract's last column, "Misc.", is every
+# write-in it does not name. The reader checks each surname against the printed heading.
+1992-11-03_general:
+  president: [George Bush | REP, Bill Clinton | DEM, Lenora Fulani | OTH, Andre Marrou | LIB,
+    Ross Perot | IND, James (Bo) Gritz | WRI, John Hagelin | WRI, J. Quinn Brisben | WRI]
+  us-senate: [Les AuCoin | DEM, Bob Packwood | REP, Frank A. Clough | WRI, Harry Lonsdale | WRI]
+  us-house-1: [Elizabeth Furse | DEM, Tony Meeker | REP]
+  us-house-2: [Denzel Ferguson | DEM, Robert F. (Bob) Smith | REP]
+  us-house-3: [Blair Bobier | LIB, Al Ritter | REP, Ron Wyden | DEM]
+  us-house-4: [Peter DeFazio | DEM, Richard L. Schulz | REP]
+  us-house-5: [Mike Kopetski | DEM, Jim Seagraves | REP]
+  secretary-of-state: [Phil Keisling | DEM, Sarah D. Lyons | OTH, Randy Miller | REP,
+    Shaun Savage | LIB]
+  treasurer: [Rose Marie Borchers | OTH, David Chen | REP, Jim Hill | DEM]
+  attorney-general: [Ted Kulongoski | DEM, Fred Oerther | LIB, Rich Rodeman | REP]
+1994-11-08_general:
+  us-house-1: [Elizabeth Furse | DEM, Brewster Gillett | OTH, Daniel E. Wilson | LIB,
+    Bill Witt | REP]
+  us-house-2: [Wes Cooley | REP, Sue C. Kupillas | DEM, Gary L. Sublett II | LIB]
+  us-house-3: [Mark Brunelle | IND, Everett Hall | REP, Gene Nanni | LIB, Ron Wyden | DEM]
+  us-house-4: [Peter DeFazio | DEM, John D. Newkirk | REP]
+  us-house-5: [Jim Bunn | REP, Catherine Webber | DEM, Jon E. Zimmer | LIB]
+  governor: [Richard Alevizos | WRI, Ed Hickam | OTH, John Kitzhaber | DEM, Ron Mellow | WRI,
+    Ron Moore | WRI, Mark Richanbach | WRI, Denny Smith | REP, “Mr. Bill” Spidal | WRI,
+    Danford P. Vander Ploeg | LIB]
+  labor-commissioner: [Mary Wendy Roberts | DEM, Jack Roberts | REP]
+1996-01-30_special:
+  us-senate: [Vickie Valdez | SOC, Lou Gold | GRN, Ron Wyden | DEM, Gene Nanni | LIB,
+    Karen E. Shilling | OTH, Gordon Smith | REP]
+1996-05-21_primary:
+  us-senate DEM: [Tom Bruggere, Bill Dwyer, Harry Lonsdale, Anna Nevenich, Jerry Rust]
+  us-senate REP: [Kirby Brumfield, Robert J. Fenton, Jeff Lewis, Lon Mabon, Gordon Smith]
+  us-house-1 DEM: [Elizabeth Furse]
+  us-house-1 REP: [Molly Hering Bordonaro, Stan Bunn, John M. Meek, Dick Noonan, Bill Rutherford,
+    Bill Witt]
+  us-house-2 DEM: [Mike Dugan, George E. Fuson]
+  us-house-2 REP: [Wes Cooley]
+  us-house-3 DEM: [Earl Blumenauer, Shirley Gold]
+  us-house-3 REP: [Scott Bruun]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Jamie Cloonan, John D. Newkirk]
+  us-house-5 DEM: [Loren W. Collins, Darlene Hooley, Sharon Scott]
+  us-house-5 REP: [Jim Bunn, David H. Miller, Clark Thomas Seeley]
+  secretary-of-state DEM: [Phil Keisling]
+  secretary-of-state REP: [Stan Ash, Paul Damian Wells]
+  treasurer DEM: [Jim Hill]
+  treasurer REP: [Bev Clarno]
+  attorney-general DEM: [Kevin L. Mannix, Hardy Myers]
+  attorney-general REP: [Victor J. Hoffer]
+1996-11-05_general:
+  president: [John Hagelin | OTH, Mary Cal Hollis | SOC, Bob Dole | REP, Bill Clinton | DEM,
+    Harry Browne | LIB, Howard Phillips | CON, Ross Perot | REF, Ralph Nader | GRN]
+  us-senate: [Michael L. Hoyes | OTH, Brent Thompson | REF, Gordon Smith | REP, Gary Kutcher | GRN,
+    Paul (Stormy) Mohn | LIB, Tom Bruggere | DEM, Christopher Phelps | SOC]
+  us-house-1: [Elizabeth Furse | DEM, David Princ | SOC, Richard Johnson | LIB, Bill Witt | REP]
+  us-house-2: [Mike Dugan | DEM, Robert F. (Bob) Smith | REP, Frank Wise | LIB]
+  us-house-3: [Joe Keating | GRN, Bruce Alexander Knight | LIB, Scott Bruun | REP,
+    Earl Blumenauer | DEM, Victoria P. Guillebeau | SOC]
+  us-house-4: [Peter A. DeFazio | DEM, David G. Duemler | SOC, William (Bill) Bonville | REF,
+    Allan Opus | GRN, Tonie Nathan | LIB, John D. Newkirk | REP]
+  us-house-5: [Darlene Hooley | DEM, Lawrence Knight Duquesne | LIB, Trey Smith | SOC,
+    Jim Bunn | REP]
+  secretary-of-state: [Stan Ash | REP, Elizabeth Ashbrook | OTH, Jon E. Zimmer | LIB,
+    Phil Keisling | DEM, Mark Furman | SOC]
+  treasurer: [Jim Hill | DEM, Bev Clarno | REP, John Vincent Meyers | OTH,
+    Marshall Montchalin | LIB, Nan Perigo | SOC]
+  attorney-general: [Victor Hoffer | REP, Karl Sorg | SOC, Michael Allan Campbell | OTH,
+    Thomas B. Cox | LIB, Hardy Myers | DEM]
+1998-05-19_primary:
+  us-senate DEM: [Ron Wyden, John Sweeney]
+  us-senate REP: [Valentine Christian, John Michael Fitzpatrick, John Lim]
+  us-house-1 DEM: [Linda Peters, David Wu, Harold H. Sigurdson]
+  us-house-1 REP: [Molly Bordonaro, Jon Kvistad]
+  us-house-2 DEM: [Ellen Wedum, Kevin M. Campbell, Jim Gilbertson]
+  us-house-2 REP: [Perry A. Atkinson, Greg Walden, John D. Newkirk, Wes Cooley]
+  us-house-3 DEM: [Earl Blumenauer]
+  us-house-3 REP: [Earl Blumenauer]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Steve J. Webb, Michael R. Cloonan]
+  us-house-5 DEM: [Darlene Hooley]
+  us-house-5 REP: [Marylin Shannon]
+  governor DEM: [Paul Damian Wells, Dave Foley, John Kitzhaber]
+  governor REP: [Jeffrey Brady, Walter Huss, Bill Sizemore, Bill Spidal]
+1998-11-03_general:
+  us-senate: [Jim Brewster | LIB, Dean M. Braa | SOC, Ron Wyden | DEM, Michael A. Campbell | OTH,
+    Karyn Moskowitz | GRN, John Lim | REP]
+  us-house-1: [Molly Bordonaro | REP, David Wu | DEM, Michael De Paulo | LIB, John F. Hryciuk | SOC]
+  us-house-2: [Lindsey Bradshaw | LIB, Rohn (Grandpa) Webb | SOC, Greg Walden | REP,
+    Kevin M. Campbell | DEM]
+  us-house-3: [Walter F. (Walt) Brown | SOC, Earl Blumenauer | DEM, Bruce Alexander Knight | LIB]
+  us-house-4: [Steve J. Webb | REP, Karl G. Sorg | SOC, Peter A. DeFazio | DEM]
+  us-house-5: [Jim Burns | OTH, Blaine Thallheimer | LIB, Marylin Shannon | REP, Ed Dover | SOC,
+    Michael Donnelly | GRN, Darlene Hooley | DEM]
+  governor: [Richard P. Burke | LIB, Blair Bobier | GRN, Roger G. Weidner | REF,
+    Bill Sizemore | REP, Patti Steurer | OTH, Trey Smith | SOC, John Kitzhaber | DEM]
+2000-05-16_primary:
+  president DEM: [Lyndon H. LaRouche Jr., Al Gore]
+  president REP: [George W. Bush, Alan Keyes]
+  us-house-1 DEM: [David Wu]
+  us-house-1 REP: [Charles Starr, Alice L. Schlenker]
+  us-house-2 DEM: [Walter Ponsford]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [John Sweeney, Earl Blumenauer]
+  us-house-3 REP: [Jeffery L. Pollock]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [John Lindsey, Wendell Robinson]
+  us-house-5 DEM: [Darlene Hooley]
+  us-house-5 REP: [Aaron J. Hill, Brian J. Boquist]
+  secretary-of-state DEM: [Bill Bradbury]
+  secretary-of-state REP: [Lynn Lundquist, Paul Damian Wells, Lynn Snodgrass]
+  treasurer DEM: [Randall Edwards, Gary Bruebaker]
+  treasurer REP: [Jon Kvistad]
+  attorney-general DEM: [Hardy Myers]
+  attorney-general REP: [Kevin L. Mannix]
+2000-11-07_general:
+  president: [Patrick J. Buchanan | IND, George W. Bush | REP, Ralph Nader | GRN,
+    John Hagelin | REF, Howard Phillips | CON, Al Gore | DEM, Harry Browne | LIB]
+  us-house-1: [Beth A. King | LIB, David Wu | DEM, Charles Starr | REP]
+  us-house-2: [Greg Walden | REP, Walter Ponsford | DEM]
+  us-house-3: [Earl Blumenauer | DEM, Walter F. (Walt) Brown | SOC, Bruce Alexander Knight | LIB,
+    Jeffery L. Pollock | REP, Tre Arrow | GRN]
+  us-house-4: [Peter A. DeFazio | DEM, David Duemler | SOC, John Lindsey | REP]
+  us-house-5: [Brian J. Boquist | REP, Darlene Hooley | DEM]
+  secretary-of-state: [Bill Bradbury | DEM, Lloyd Marbet | GRN, Lynn Snodgrass | REP,
+    E. J. (Ed) Pole II | LIB]
+  treasurer: [Leonard Zack | REF, Randall Edwards | DEM, Carlos F. Lucero | CON, Jon Kvistad | REP,
+    Mitchell T. Shults | LIB]
+  attorney-general: [Hardy Myers | DEM, Kevin L. Mannix | REP, Thomas B. Cox | LIB]
+2002-05-21_primary:
+  us-senate DEM: [Craig Hanson, Greg Haven, Bill Bradbury]
+  us-senate REP: [Gordon H. Smith]
+  us-house-1 DEM: [David Wu]
+  us-house-1 REP: [Jim Greenfield]
+  us-house-2 DEM: [Peter Buckley, John C. McColgan]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [Earl Blumenauer, John Sweeney]
+  us-house-3 REP: [Sarah Seale]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Liz VanLeeuwen]
+  us-house-5 DEM: [Darlene Hooley]
+  us-house-5 REP: [Brian J. Boquist, Craig L. Schelske]
+  governor DEM: [Jim Hill, Caleb Burns, Ted Kulongoski, William Peter Allen, Bev Stein]
+  governor REP: [Roger Weidner, Kevin L. Mannix, W. Ames Curtright, Lee R. Shindler, Ron Saxton,
+    Jack Roberts]
+2002-11-05_general:
+  us-senate: [Lon Mabon | CON, Bill Bradbury | DEM, Gordon H. Smith | REP, Dan Fitzgerald | LIB]
+  us-house-1: [Jim Greenfield | REP, David Wu | DEM, Beth A. King | LIB]
+  us-house-2: [Mike Wood | LIB, Greg Walden | REP, Peter Buckley | DEM]
+  us-house-3: [Kevin Jones | LIB, Walter F. (Walt) Brown | SOC, David Brownlow | CON,
+    Earl Blumenauer | DEM, Sarah Seale | REP]
+  us-house-4: [Peter A. DeFazio | DEM, Chris Bigelow | LIB, Liz VanLeeuwen | REP]
+  us-house-5: [Brian J. Boquist | REP, Darlene Hooley | DEM]
+  governor: [Kevin L. Mannix | REP, Tom Cox | LIB, Ted Kulongoski | DEM]
+2004-05-18_primary:
+  president DEM: [Lyndon H. LaRouche Jr., Dennis J. Kucinich, John F. Kerry]
+  president REP: [George W. Bush]
+  us-senate DEM: [Ron Wyden]
+  us-senate REP: [Pavel Goberman, Al King, Bruce Broussard, E. Bowerman, Philip Petrie,
+    Thomas Lee Abshier]
+  us-house-1 DEM: [David Wu]
+  us-house-1 REP: [Jason Meshell, DC Tim Phillips, Goli Ameri]
+  us-house-2 DEM: [John C. McColgan]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [Earl Blumenauer, John Sweeney]
+  us-house-3 REP: [Tami Mars]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Jim Feldkamp]
+  us-house-5 DEM: [Andrew Kaza, Darlene Hooley]
+  us-house-5 REP: [Jim Zupancic, Jackie Winters]
+  secretary-of-state DEM: [Bill Bradbury, Paul Damian Wells]
+  secretary-of-state REP: [Fred Granum, Betsy L. Close]
+  treasurer DEM: [Randall Edwards]
+  treasurer REP: [Jeff Caton]
+  attorney-general DEM: [Hardy Myers]
+  attorney-general REP: [Paul Connolly]
+2004-11-02_general:
+  president: [John F. Kerry | DEM, David Cobb | GRN, Michael Anthony Peroutka | CON,
+    Michael Badnarik | LIB, George W. Bush | REP]
+  us-senate: [Teresa Keane | GRN, Al King | REP, Dan Fitzgerald | LIB, Ron Wyden | DEM,
+    David Brownlow | CON]
+  us-house-1: [Goli Ameri | REP, Dean Wolf | CON, David Wu | DEM]
+  us-house-2: [Jim Lindsay | LIB, John C. McColgan | DEM, Greg Walden | REP,
+    "Jack Alan Brown, Jr. | CON"]
+  us-house-3: [Tami Mars | REP, Dale Winegarden | CON, Earl Blumenauer | DEM,
+    Walter F. (Walt) Brown | SOC]
+  us-house-4: [Peter A. DeFazio | DEM, Jim Feldkamp | REP, Michael Paul Marsh | CON,
+    Jacob Boone | LIB]
+  us-house-5: [Jerry Defoe | LIB, Darlene Hooley | DEM, Jim Zupancic | REP, Joseph H. Bitz | CON]
+  secretary-of-state: [Betsy L. Close | REP, Richard Morley | LIB, Bill Bradbury | DEM]
+  treasurer: [Randall Edwards | DEM, Jeff Caton | REP, Carole D. Winegarden | CON,
+    Mitch Shults | LIB]
+  attorney-general: [Richard D. Hake | CON, Paul Connolly | REP, Hardy Myers | DEM,
+    "Donald G. Smith, Jr. | LIB"]
+2006-05-16_primary:
+  us-house-1 DEM: [Shantu Shah, David Wu, Alexa J. Lewis, Pavel Goberman]
+  us-house-1 REP: [Derrick Kitts]
+  us-house-2 DEM: [Charles H. Butcher III, Scott Silver, Dan Davis, Carol Voisin]
+  us-house-2 REP: [Greg Walden, Paul A. Daghlian]
+  us-house-3 DEM: [Earl Blumenauer, John Sweeney]
+  us-house-3 REP: [Bruce Broussard]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Jim Feldkamp, Monica Johnson]
+  us-house-5 DEM: [Darlene Hooley]
+  us-house-5 REP: [Mike Erickson]
+  governor DEM: [Pete Sorenson, Ted Kulongoski, Jim Hill]
+  governor REP: [Kevin L. Mannix, W. Ames Curtright, David W. Beem, Bob Leonard Forthan,
+    Jason A. Atkinson, Ron Saxton, William E. Spidal, Gordon Leitch]
+2006-11-07_general:
+  us-house-1: [Derrick Kitts | REP, David Wu | DEM, Dean Wolf | CON, Drake Davis | LIB]
+  us-house-2: ["Jack Alan Brown, Jr. | CON", Carol Voisin | DEM, Greg Walden | REP]
+  us-house-3: [Earl Blumenauer | DEM, David Brownlow | CON, Bruce Broussard | REP]
+  us-house-4: [Jim Feldkamp | REP, Peter A. DeFazio | DEM]
+  us-house-5: [Mike Erickson | REP, Douglas Patterson | CON, Paul Aranas | GRN,
+    Darlene Hooley | DEM]
+  governor: [Joe Keating | GRN, Ted Kulongoski | DEM, Richard Morley | LIB, Mary Starrett | CON,
+    Ron Saxton | REP]
+2008-05-20_primary:
+  president DEM: [Hillary Clinton, Barack Obama]
+  president REP: [John McCain, Ron Paul]
+  us-senate DEM: [Pavel Goberman, Jeff Merkley, Roger S. Obrist, David Loera, Candy Neville,
+    Steve Novick]
+  us-senate REP: [Gordon H. Smith, Gordon Leitch]
+  us-house-1 DEM: [Will Hobbs, David Wu, Mark Welyczko]
+  us-house-1 REP: [Joel Haugen, Claude William Chappell IV]
+  us-house-2 DEM: [Noah Lemas]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [Earl Blumenauer, John Sweeney, Joseph Walsh]
+  us-house-3 REP: [Delia Lopez]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Peter A. DeFazio]
+  us-house-5 DEM: [Kurt Schrader, Andrew Foster, Steve Marks, Nancy Moran, Richard Nathe]
+  us-house-5 REP: [Mike Erickson, Kevin L. Mannix, Richard (RJ) Wilson]
+  secretary-of-state DEM: [Kate Brown, Rick Metsger, Vicki L. Walker, Paul Damian Wells]
+  secretary-of-state REP: [Rick Dancer]
+  treasurer DEM: [Ben Westlund]
+  treasurer REP: [Allen Alley]
+  attorney-general DEM: [John R. Kroger, Greg Macpherson]
+  attorney-general REP: [John R. Kroger]
+2008-11-04_general:
+  president: [Ralph Nader | OTH, Cynthia McKinney | GRN, John McCain | REP, Bob Barr | LIB,
+    Chuck Baldwin | CON, Barack Obama | DEM]
+  us-senate: [Gordon H. Smith | REP, Jeff Merkley | DEM, Dave Brownlow | CON]
+  us-house-1: [Joel Haugen | IND, Chris Henry | GRN, Scott Semrau | CON, David Wu | DEM,
+    H. Joe Tabor | LIB]
+  us-house-2: [Richard D. Hake | CON, Tristin Mock | GRN, Greg Walden | REP, Noah Lemas | DEM]
+  us-house-3: [Michael Meo | GRN, Earl Blumenauer | DEM, Delia Lopez | REP]
+  us-house-4: [Jaynee Germond | CON, Mike Beilstein | GRN, Peter A. DeFazio | DEM]
+  us-house-5: [Kurt Schrader | DEM, Mike Erickson | REP, Steve Milligan | LIB, Sean Bates | IND,
+    Douglas Patterson | CON, Alex Polikoff | GRN]
+  secretary-of-state: [Kate Brown | DEM, Seth Alan Woolley | GRN, Rick Dancer | REP]
+  treasurer: [Allen Alley | REP, Michael Marsh | CON, Ben Westlund | DEM]
+  attorney-general: [John R. Kroger | DEM, J. Ashlee Albies | WFP, Walter F. (Walt) Brown | GRN,
+    James E. Leuenberger | CON]
+2010-05-18_primary:
+  us-senate DEM: [Pavel Goberman, Loren Hooker, Ron Wyden]
+  us-senate REP: [Tom Stutzman, Robin S. Parker, Loren Later, G. Shane Dinkel, Jim Huffman,
+    Walter H. Woodland, Keith Waldron]
+  us-house-1 DEM: [David Robinson, David Wu]
+  us-house-1 REP: [Douglas Fitzgerald Keller, John Kuzmanich, Stephan Andrew Brodhead,
+    Rob Cornilles]
+  us-house-2 DEM: [Joyce B. Segers]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [John Sweeney, Earl Blumenauer]
+  us-house-3 REP: [Delia Lopez]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Jaynee Germond, Art Robinson]
+  us-house-5 DEM: [Kurt Schrader]
+  us-house-5 REP: [Scott Bruun, Fred Thompson]
+  governor DEM: [Roger Obrist, John Kitzhaber, Bill Bradbury]
+  governor REP: [Bill Sizemore, John Lim, Darren Karr, Clark Colvin, William Ames Curtright,
+    Chris Dudley, Bob Forthan, Allen Alley, Rex O. Watkins]
+  treasurer DEM: [Rick Metsger, Ted Wheeler]
+  treasurer REP: [Chris Telfer]
+2010-11-02_general:
+  us-senate: [Jim Huffman | REP, Rick Staggenborg | PRG, Ron Wyden | DEM, Marc Delphine | LIB,
+    Bruce Cronk | WFP]
+  us-house-1: [Chris Henry | GRN, H. Joe Tabor | LIB, Don LaMunyon | CON, David Wu | DEM,
+    Rob Cornilles | REP]
+  us-house-2: [Joyce B. Segers | DEM, Greg Walden | REP]
+  us-house-3: [Earl Blumenauer | DEM, Delia Lopez | REP, Jeff Lawrence | LIB, Michael Meo | GRN]
+  us-house-4: [Mike Beilstein | GRN, Art Robinson | REP, Peter A. DeFazio | DEM]
+  us-house-5: [Kurt Schrader | DEM, Scott Bruun | REP, Chris Lugo | GRN]
+  governor: [John Kitzhaber | DEM, Greg Kord | CON, Wes Wagner | LIB, Chris Dudley | REP]
+  treasurer: [Walter F. (Walt) Brown | PRG, Chris Telfer | REP, Ted Wheeler | DEM,
+    Michael Marsh | CON]
+2011-11-08_primary:
+  us-house-1 DEM: [Dominic Hammon, Suzanne Bonamici, Brad Witt, Saba Ahmed, Brad Avakian,
+    Dan Strite, Robert E. Lettin, Todd Lee Ritter]
+  us-house-1 REP: [Lisa Michaels, D. R. Delgado-Morgan, Pavel Goberman, Jim Greenfield,
+    Rob Cornilles]
+2012-01-31_special:
+  us-house-1: [James Foster | LIB, Rob Cornilles | REP, Suzanne Bonamici | DEM,
+    Steve Reynolds | PRG]
+2012-05-15_primary:
+  president DEM: [Barack Obama]
+  president REP: [Rick Santorum, Ron Paul, Newt Gingrich, Mitt Romney]
+  us-house-1 DEM: [Suzanne Bonamici]
+  us-house-1 REP: [Lisa Michaels, Delinda Morgan]
+  us-house-2 DEM: [John Sweeney, Joyce B. Segers]
+  us-house-2 REP: [Greg Walden]
+  us-house-3 DEM: [Earl Blumenauer]
+  us-house-3 REP: [Ronald Green, Delia Lopez]
+  us-house-4 DEM: [Peter A. DeFazio, Matthew L. Robinson]
+  us-house-4 REP: [Art Robinson]
+  us-house-5 DEM: [Kurt Schrader]
+  us-house-5 REP: [Fred Thompson, Karen Bowerman]
+  secretary-of-state DEM: [Kate Brown, Paul Damian Wells]
+  secretary-of-state REP: [Knute Buehler]
+  treasurer DEM: [Ted Wheeler]
+  treasurer REP: [Tom Cox]
+  attorney-general DEM: [Dwight Holton, Ellen Rosenblum]
+  attorney-general REP: [James L. Buchal]
+2012-11-06_general:
+  president: [Barack Obama | DEM, Jill Stein | GRN, Ross C. (Rocky) Anderson | PRG,
+    Gary Johnson | LIB, Mitt Romney | REP, Will Christensen | CON]
+  us-house-1: [Bob Ekstrom | CON, Delinda Morgan | REP, Suzanne Bonamici | DEM,
+    Steven Reynolds | PRG]
+  us-house-2: [Joyce B. Segers | DEM, Greg Walden | REP, Joe Tabor | LIB]
+  us-house-3: [Earl Blumenauer | DEM, Woodrow Broadnax | GRN, Michael Cline | LIB,
+    Ronald Green | REP]
+  us-house-4: [Peter A. DeFazio | DEM, Chuck Huntting | LIB, Art Robinson | REP]
+  us-house-5: [Kurt Schrader | DEM, Fred Thompson | REP, Raymond Baldwin | CON,
+    Christina Jean Lugo | GRN]
+  secretary-of-state: [Seth Woolley | GRN, Robert Wolfe | PRG, Bruce Alexander Knight | LIB,
+    Kate Brown | DEM, Knute Buehler | REP]
+  treasurer: [Ted Wheeler | DEM, Cameron Whitten | PRG, John F. Mahler | LIB,
+    Michael Paul Marsh | CON, Tom Cox | REP]
+  attorney-general: [Chris Henry | PRG, James L. Buchal | REP, James E. Leuenberger | CON,
+    Ellen Rosenblum | DEM]
+2014-05-20_primary:
+  us-senate DEM: [Pavel Goberman, Jeff Merkley, William Bryk]
+  us-senate REP: [Monica Wehby, Jo Rae Perkins, Mark Callahan, Timothy I. Crawley, Jason Conger]
+  us-house-1 DEM: [Suzanne Bonamici]
+  us-house-1 REP: [Delinda Delgado Morgan, Jason Yates, Bob Niemeyer]
+  us-house-2 DEM: [C. F. (Frank) Vulliet, Aelea Christofferson, Barney Spera]
+  us-house-2 REP: [Greg Walden, Dennis B. Linthicum]
+  us-house-3 DEM: [Earl Blumenauer]
+  us-house-3 REP: [James Buchal]
+  us-house-4 DEM: [Peter A. DeFazio]
+  us-house-4 REP: [Art Robinson]
+  us-house-5 DEM: [Anita Brown, Kurt Schrader]
+  us-house-5 REP: [Ben Pollock, Tootie Smith]
+  governor DEM: [Ifeanyichukwu C. Diru, John Kitzhaber]
+  governor REP: [Bruce A. Cuff, Gordon Challstrom, Tim Carr, Dennis Richardson, Mae Rafferty,
+    Darren Karr]
+2014-11-04_general:
+  us-senate: [Mike Montchalin | LIB, Jeff Merkley | DEM, Christina Jean Lugo | GRN,
+    James E. Leuenberger | CON, Monica Wehby | REP]
+  us-house-1: [Steven C. Reynolds | GRN, Jason Yates | REP, Suzanne Bonamici | DEM,
+    James Foster | LIB]
+  us-house-2: [Aelea Christofferson | DEM, Sharon L. Durbin | LIB, Greg Walden | REP]
+  us-house-3: [Michael Meo | GRN, James Buchal | REP, Earl Blumenauer | DEM,
+    Jeffrey J. Langan | LIB, David Walker | IND]
+  us-house-4: [David L. Chester | LIB, Art Robinson | REP, Peter A. DeFazio | DEM,
+    Mike Beilstein | GRN]
+  us-house-5: [Raymond Baldwin | CON, Daniel K. Souza | LIB, Kurt Schrader | DEM,
+    Tootie Smith | REP, Marvin Sannes | IND]
+  governor: [Dennis Richardson | REP, Chris Henry | PRG, Aaron Auer | CON, John Kitzhaber | DEM,
+    Paul Grad | LIB, Jason Levin | GRN]
+2016-05-17_primary:
+  president DEM: [Hillary Clinton, Bernie Sanders]
+  president REP: [Ted Cruz, John R. Kasich, Donald J. Trump]
+  us-senate DEM: [Ron Wyden, Paul B. Weaver, Kevin H. Stine]
+  us-senate REP: [Sam Carpenter, Mark Callahan, Faye Stewart, Dan Laschober]
+  us-house-1 DEM: [Suzanne Bonamici, Shabba Woodley]
+  us-house-1 REP: [Jonathan E. Burgess, Brian J. Heinrich, Delinda Morgan]
+  us-house-2 DEM: [James (Jim) Crary]
+  us-house-2 REP: [Paul J. Romero Jr., Greg Walden]
+  us-house-3 DEM: [Earl Blumenauer]
+  us-house-3 REP: [David W. Walker]
+  us-house-4 DEM: [Peter A. DeFazio, Joseph McKinney]
+  us-house-4 REP: [Art Robinson, Jo Rae Perkins]
+  us-house-5 DEM: [Kurt Schrader, Dave McTeague]
+  us-house-5 REP: [Earl D. Rainey, Colm Willis, Ben West, Seth Allan]
+  governor DEM: [Kate Brown, Julian Bell, Chet Chance, Kevin M. Forsythe, Dave Stauffer,
+    Steve Johnson]
+  governor REP: [Bruce Cuff, Bob Niemeyer, Bob Forthan, Bud Pierce, Allen Alley]
+  secretary-of-state DEM: [Richard Devlin, Brad Avakian, Val Hoyle]
+  secretary-of-state REP: [Dennis Richardson, Sid Leiken]
+  treasurer DEM: [Tobias Read]
+  treasurer REP: [Jeff Gudman]
+  attorney-general DEM: [Ellen Rosenblum]
+  attorney-general REP: [Daniel Zene Crowe]
+2016-11-08_general:
+  president: [Donald J. Trump | REP, Hillary Clinton | DEM, Jill Stein | GRN, Gary Johnson | LIB]
+  us-senate: [Steven C. Reynolds | IND, Ron Wyden | DEM, Mark Callahan | REP, Eric Navickas | GRN,
+    Jim Lindsay | LIB, Shanti S. Lewallen | WFP]
+  us-house-1: [Brian J. Heinrich | REP, Suzanne Bonamici | DEM, Kyle Sheahan | LIB]
+  us-house-2: [Greg Walden | REP, James (Jim) Crary | DEM]
+  us-house-3: [David Delk | PRG, David W. Walker | IND, Earl Blumenauer | DEM]
+  us-house-4: [Peter A. DeFazio | DEM, Art Robinson | REP, Mike Beilstein | GRN, Gil Guthrie | LIB]
+  us-house-5: [Colm Willis | REP, Kurt Schrader | DEM, Marvin Sandnes | GRN]
+  governor: [James Foster | LIB, Kate Brown | DEM, Cliff Thomason | IND, Aaron Donald Auer | CON,
+    Bud Pierce | REP]
+  secretary-of-state: [Sharon L. Durbin | LIB, Dennis Richardson | REP, Paul Damian Wells | IND,
+    Brad Avakian | DEM, Alan Zundel | GRN, Michael Marsh | CON]
+  treasurer: [Chris Henry | PRG, Tobias Read | DEM, Jeff Gudman | REP, Chris Telfer | IND]
+  attorney-general: [Lars D. H. Hedbor | LIB, Ellen Rosenblum | DEM, Daniel Zene Crowe | REP]
+2018-05-15_primary:
+  us-house-1 DEM: [Ricky Barajas, Suzanne Bonamici, Michael E. Stansfield]
+  us-house-1 REP: [John Verbeek, George Griffith, Preston L. Miller]
+  us-house-2 DEM: [Eric Burnette, Michael Byrne, Tim S. White, Raz Mason, Jamie McLeod-Skinner,
+    James (Jim) Crary, Jennifer (Jenni) Neahring]
+  us-house-2 REP: [Randy Pollock, Greg Walden, Paul J. Romero Jr.]
+  us-house-3 DEM: [Charles Rand Barnett, Earl Blumenauer, Ben Lavine, Eric Hafner]
+  us-house-3 REP: [Thomas S. Harrison IV]
+  us-house-4 DEM: [Daniel R. Arcangel, Peter A. DeFazio]
+  us-house-4 REP: [Michael Polen, Jo Rae Perkins, Court Boice, Stefan G. Strek, Art Robinson]
+  us-house-5 DEM: [Peter Wright, Kurt Schrader]
+  us-house-5 REP: [Robert L. Reynolds, Mark Callahan, Joey Nations]
+  governor DEM: [Ed Jones, Kate Brown, Candace Neville]
+  governor REP: [Knute Buehler, Keenan W. Bohach, Greg C. Wooldridge, Jonathan I. Edwards III,
+    David W. Stauffer, Jeff Smith, Jack W. Tacy, Brett Hyland, Bruce Cuff, Sam Carpenter]
+2018-11-06_general:
+  us-house-1: [Drew A. Layda | LIB, Suzanne Bonamici | DEM, John Verbeek | REP]
+  us-house-2: [Mark R. Roberts | IND, Greg Walden | REP, Jamie McLeod-Skinner | DEM]
+  us-house-3: [Marc W. Koller | IND, Earl Blumenauer | DEM, Gary Lyndon Dye | LIB,
+    Michael Marsh | CON, Tom Harrison | REP]
+  us-house-4: [Art Robinson | REP, Richard R. Jacobson | LIB, Mike Beilstein | GRN,
+    Peter DeFazio | DEM]
+  us-house-5: [Mark Callahan | REP, Dan Souza | LIB, Marvin Sandnes | GRN, Kurt Schrader | DEM]
+  governor: [Aaron Auer | CON, Nick Chen | LIB, Kate Brown | DEM, Knute Buehler | REP,
+    Patrick Starnes | IND, Chris Henry | PRG]
+2020-05-19_primary:
+  president DEM: [Joseph R. Biden, Bernie Sanders, Elizabeth Warren, Tulsi Gabbard]
+  president REP: [Donald J. Trump]
+  us-senate DEM: [Jeff Merkley]
+  us-senate REP: [Paul J. Romero Jr., Robert Schwartz, Jo Rae Perkins, John Verbeek]
+  us-house-1 DEM: [Heidi Briones, Suzanne Bonamici, Ricky Barajas, Amanda Siebe]
+  us-house-1 REP: [Army (Armidia) Murray, Christopher C. Christensen]
+  us-house-2 DEM: [Jack Howard, John P. Holm, Nick (Nik) L. Heuertz, Alex Spenser, Chris Vaughn]
+  us-house-2 REP: [Mark R. Roberts, Knute Buehler, Cliff Bentz, Kenneth W. Medenbach, Jeff Smith,
+    Travis A. Fager, Justin Livingston, Jimmy Crumpacker, Glenn Carey, David R. Campbell,
+    Jason A. Atkinson]
+  us-house-3 DEM: [Earl Blumenauer, Charles Rand Barnett, Dane Wilcox, Albert Lee, Matthew S. Davis]
+  us-house-3 REP: [Frank Hecker, Tom Harrison, Joanna Harbour]
+  us-house-4 DEM: [Peter A. DeFazio, Doyle Elizabeth Canning]
+  us-house-4 REP: [Alek Skarlatos, Nelson Ijih]
+  us-house-5 DEM: [Blair G. Reynolds, Kurt Schrader, Mark F. Gamba]
+  us-house-5 REP: [Angela Roman, Amy Ryan Courser, G. Shane Dinkel, Joey Nations]
+  secretary-of-state DEM: [Mark D. Hass, Jamie McLeod-Skinner, Shemia Fagan]
+  secretary-of-state REP: [Kim Thatcher, Dave W. Stauffer]
+  treasurer DEM: [Tobias Read]
+  treasurer REP: [Jeff Gudman]
+  attorney-general DEM: [Ellen Rosenblum]
+  attorney-general REP: [Michael Cross]
+2020-11-03_general:
+  president: [Donald J. Trump | REP, Joseph R. Biden | DEM, Jo Jorgensen | LIB, Howie Hawkins | GRN,
+    Dario Hunter | PRG]
+  us-senate: [Jo Rae Perkins | REP, Jeff Merkley | DEM, Ibrahim A. Taher | GRN, Gary Dye | LIB]
+  us-house-1: [Suzanne Bonamici | DEM, Christopher C. Christensen | REP]
+  us-house-2: [Robert Werch | LIB, Cliff Bentz | REP, Alex Spenser | DEM]
+  us-house-3: [Earl Blumenauer | DEM, Joanna Harbour | REP, Alex C. DiBlasi | GRN,
+    Josh Solomon | LIB]
+  us-house-4: [Daniel Hoffay | GRN, Peter DeFazio | DEM, Alek Skarlatos | REP]
+  us-house-5: [Matthew James Rix | LIB, Amy Ryan Courser | REP, Kurt Schrader | DEM]
+  secretary-of-state: [Nathalie Paravicini | GRN, Kyle Markley | LIB, Kim Thatcher | REP,
+    Shemia Fagan | DEM]
+  treasurer: [Michael P. Marsh | CON, Tobias Read | DEM, Chris Henry | IND, Jeff Gudman | REP]
+  attorney-general: [Ellen Rosenblum | DEM, Lars D. H. Hedbor | LIB, Michael Cross | REP]
+2022-05-17_primary:
+  us-senate DEM: [Ron Wyden, Brent Thompson, William E. Barlow III]
+  us-senate REP: [Darin Harbick, Sam Palmer, Jo Rae Perkins, Christopher C. Christensen,
+    Ibra A. Taher, Robert M. Fleming, Jason Beebe]
+  us-house-1 DEM: [Christian Robertson, Scott Phillips, Suzanne Bonamici]
+  us-house-1 REP: [Christopher A. Mann, Armidia (Army) Murray]
+  us-house-2 DEM: [Adam Prine, Joe Yetter]
+  us-house-2 REP: [Mark Cavener, Katherine M. Gallant, Cliff S. Bentz]
+  us-house-3 DEM: [Jonathan E. Polhemus, Earl Blumenauer]
+  us-house-3 REP: [Joanna Harbour]
+  us-house-4 DEM: [Sami Al-Abdrabbuh, G. Tommy Smith, John S. Selker, Steve William Laible,
+    Val Hoyle, Jake Matthews, Doyle E. Canning, Andrew Kalloch]
+  us-house-4 REP: [Alek Skarlatos]
+  us-house-5 DEM: [Kurt Schrader, Jamie McLeod-Skinner]
+  us-house-5 REP: [Madison Oatman, Laurel L. Roses, Jimmy Crumpacker, Lori Chavez-DeRemer,
+    John Di Paola]
+  us-house-6 DEM: [Cody Reynolds, Teresa Alonso Leon, Andrea Salinas, Loretta Smith,
+    Kathleen Harder, Matt West, Greg Goodwin, Carrick Flynn, Ricky Barajas]
+  us-house-6 REP: [Amy L. Ryan Courser, David Russ, Nathan A. Sandvig, Angela Plowhead, Ron Noble,
+    Mike Erickson, Jim Bunn]
+  governor DEM: [Tobias Read, John Sweeney, Patrick E. Starnes, Dave W. Stauffer, Peter W. Hall,
+    Genevieve H. Wilson, Keisha Lanell Merchant, Michael Cross, George L. Carrillo, Tina Kotek,
+    Michael Trimble, Ifeanyichukwu C. Diru, Wilson R. Bright, Julian Bell, David Beem]
+  governor REP: [Amber R. Richardson, Bill Sizemore, Stefan G. Strek, Nick Hess, John G. Presco,
+    Bud Pierce, Stan Pulliam, Kerry McQuisten, Tim McCloud, Brandon C. Merritt, Reed Christensen,
+    Jessica Gomez, Marc Thielman, Bob Tiernan, Christine Drazan, Court Boice, Bridget Barton,
+    Raymond Baldwin, David A. Burch]
+2022-11-08_general:
+  us-senate: [Jo Rae Perkins | REP, Dan Pulju | GRN, Ron Wyden | DEM, Chris Henry | PRG]
+  us-house-1: [Christopher A. Mann | REP, Suzanne Bonamici | DEM]
+  us-house-2: [Joe Yetter | DEM, Cliff S. Bentz | REP]
+  us-house-3: [Earl Blumenauer | DEM, Joanna Harbour | REP, David E. Delk | PRG]
+  us-house-4: [Alek Skarlatos | REP, Mike Beilstein | GRN, Levi Leatherberry | IND, Val Hoyle | DEM,
+    Jim Howard | CON]
+  us-house-5: [Lori Chavez-DeRemer | REP, Jamie McLeod-Skinner | DEM]
+  us-house-6: [Larry D. McFarland | CON, Andrea Salinas | DEM, Mike Erickson | REP]
+  governor: [Tina Kotek | DEM, Donice Noelle Smith | CON, R. Leon Noble | LIB, Betsy Johnson | IND,
+    Christine Drazan | REP]
+2024-05-21_primary:
+  president DEM: [Joseph R. Biden Jr., Marianne Williamson]
+  president REP: [Donald J. Trump]
+  us-house-1 DEM: [Suzanne Bonamici, Jamil O. Ahmad, Courtney E. Casgraux]
+  us-house-1 REP: [Bob Todd]
+  us-house-2 DEM: [Steve William Laible, Dan Ruby]
+  us-house-2 REP: [Jason Beebe, Cliff Bentz]
+  us-house-3 DEM: [Maxine E. Dexter, Ricardo Barajas, Nolan Bylenga, Rachel Lydia Rand,
+    Michael Jonas, Susheela Jayapal, Eddy Morales]
+  us-house-3 REP: [Gary L. Dye, Teresa Orwig, Joanna Harbour]
+  us-house-4 DEM: [Val Hoyle]
+  us-house-4 REP: [Monique DeSpain, Amy L. Ryan Courser]
+  us-house-5 DEM: [Janelle S. Bynum, Jamie McLeod-Skinner]
+  us-house-5 REP: [Lori Chavez-DeRemer]
+  us-house-6 DEM: [Cody Reynolds, Andrea Salinas]
+  us-house-6 REP: [Mike Erickson, David A. Burch, David Russ, Conrad J. Herold]
+  secretary-of-state DEM: [James (Jim) Crary, Paul Damian Wells, Tobias Read, Dave W. Stauffer,
+    James Manning Jr.]
+  secretary-of-state REP: [Brent Barker, Dennis Linthicum, Tim McCloud]
+  treasurer DEM: [Jeff Gudman, Elizabeth Steiner]
+  treasurer REP: [Brian J. Boquist]
+  attorney-general DEM: [Dan Rayfield, Shaina Maxey Pomerantz]
+  attorney-general REP: [Michael Cross, Will Lathrop]
+2024-11-05_general:
+  president: ["Robert F. Kennedy, Jr. | OTH", Cornel West | PRG, Chase Oliver | LIB,
+    Randall Terry | CON, Donald J. Trump | REP, Jill Stein | GRN, Kamala D. Harris | DEM]
+  us-house-1: [Suzanne Bonamici | DEM, Bob Todd | REP, Joe Christman | LIB]
+  us-house-2: [Cliff Bentz | REP, Michael Kurt Stettler | CON, Dan Ruby | DEM]
+  us-house-3: [David W. Walker | IND, Joe Meyer | GRN, David K. Frosch | CON, Joanna Harbour | REP,
+    Maxine E. Dexter | DEM]
+  us-house-4: [Dan Bahlen | LIB, Justin Filip | GRN, Val Hoyle | DEM, Monique DeSpain | REP]
+  us-house-5: [Janelle S. Bynum | DEM, Andrea Thorn Townsend | GRN, Lori Chavez-DeRemer | REP,
+    Sonja Feintech | LIB, Brett Smith | IND]
+  us-house-6: [Mike Erickson | REP, Andrea Salinas | DEM]
+  secretary-of-state: [Nathalie Paravicini | GRN, Dennis Linthicum | REP, Tobias Read | DEM]
+  treasurer: [Mary King | WFP, Brian J. Boquist | REP, Elizabeth Steiner | DEM]
+  attorney-general: [Will Lathrop | REP, Dan Rayfield | DEM]
+2026-05-19_primary:
+  us-senate DEM: [Jeff Merkley, Paul Damian Wells]
+  us-senate REP: [Brent Barker, Deborah C. Brown, David A. Burch, Russell McAlmond, Jo Rae Perkins,
+    Timothy Skelton, David Brock Smith]
+  us-house-1 DEM: [Jamil O. Ahmad, Suzanne Bonamici]
+  us-house-1 REP: [Barbara J. Kahl, John Verbeek]
+  us-house-2 DEM: [Chris Beck, Mary Doyle, Rebecca Mueller, Patty Snow, Dawn Rasmussen,
+    Peter Quince]
+  us-house-2 REP: [Cliff Bentz, Andrea Carr, Peter J. Larson]
+  us-house-3 DEM: [Andrew Castilleja, Maxine E. Dexter, Jessica Salas]
+  us-house-3 REP: [Loran Ayles]
+  us-house-4 DEM: [Daniel B. Bahlen, Melissa Bird, Val Hoyle]
+  us-house-4 REP: [Monique DeSpain, Stefan G. Strek]
+  us-house-5 DEM: [Janelle S. Bynum, Zeva Rosenbaum]
+  us-house-5 REP: [Patti Adair, Jonathan Lockwood]
+  us-house-6 DEM: [Andrea Salinas]
+  us-house-6 REP: [David Russ]
+  governor DEM: [Forest (Fora) Alexander, James Atkinson IV, Cal Kishawi, Tina Kotek,
+    Donnie M. Beckwith, David W. Beem, Steve William Laible, Brittany Jones, Tristan Sheppard,
+    Miranda Weigler]
+  governor REP: [Danielle Bethell, Hope A. Dalrymple, Ed Diehl, Christine Drazan, Chris Dudley,
+    Kyle M. Duyck, David Medina, Robert Neuman, Brad T. Peters, Paul J. Romero Jr., Wen Waddell,
+    Martin Ward, Tim O. Youker, DeAngelo Leroy Turner]
+2026-11-03_general:
+  us-senate: [David Brock Smith | REP, Jeff Merkley | DEM, Gary Lyndon Dye | LIB, Chris Henry | PRG]
+  us-house-1: [Barbara J. Kahl | REP, Suzanne Bonamici | DEM]
+  us-house-2: [Chris Beck | DEM, Cliff Bentz | REP]
+  us-house-3: [Maxine E. Dexter | DEM, Loran Ayles | REP]
+  us-house-4: [Monique DeSpain | REP, Val Hoyle | DEM, Justin Filip | GRN]
+  us-house-5: [Janelle S. Bynum | DEM, Andrea Townsend | GRN, Patti Adair | REP]
+  us-house-6: [Andrea Salinas | DEM, David Russ | REP]
+  governor: [Brett Smith | GRN, Tina Kotek | DEM, Christine Drazan | REP]

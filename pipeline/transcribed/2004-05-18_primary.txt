@@ -1,0 +1,40 @@
+# The first page of record 6873505 is a picture; the rest of that abstract has text.
+
+== president DEM (page 1)
+Baker 94 260 1,296 116
+Benton 115 2,925 6,680 137
+Clackamas 892 3,925 29,751 796
+Clatsop 107 511 3,631 123
+Columbia 198 671 5,052 204
+Coos 347 1,239 6,236 446
+Crook 81 195 1,244 109
+Curry 104 319 2,058 108
+Deschutes 357 2,080 10,226 525
+Douglas 360 1,720 6,669 407
+Gilliam 8 20 198 14
+Grant 35 85 386 112
+Harney 30 110 442 92
+Hood River 49 481 1,937 58
+Jackson 383 4,015 12,790 467
+Jefferson 51 209 1,094 50
+Josephine 217 1,298 5,010 333
+Klamath 283 838 3,272 315
+Lake 36 76 324 54
+Lane 772 8,805 33,165 988
+Lincoln 132 1,224 4,781 120
+Linn 287 1,109 6,305 306
+Malheur 95 182 1,164 112
+Marion 762 3,272 19,309 726
+Morrow 31 59 546 38
+Multnomah 1,282 16,429 73,888 1,635
+Polk 116 848 4,485 144
+Sherman 8 21 156 9
+Tillamook 74 593 2,702 96
+Umatilla 161 479 3,234 184
+Union 148 406 1,907 144
+Wallowa 28 90 513 91
+Wasco 80 369 2,006 86
+Washington 637 4,146 31,728 758
+Wheeler 9 26 118 23
+Yamhill 202 984 5,501 224
+TOTAL 8,571 60,019 289,804 10,150

@@ -1,0 +1,41 @@
+# The table for this race leaves Hood River’s “Misc.” column blank; the printed total
+# shows it is zero. The other races are read from the abstract itself, record 8411075.
+
+== governor DEM (page 7)
+Baker 110 253 1,257 29
+Benton 145 270 6,976 74
+Clackamas 1,030 2,183 25,910 34
+Clatsop 117 242 3,171 141
+Columbia 328 662 4,815 63
+Coos 570 1,110 4,696 89
+Crook 97 230 1,082 27
+Curry 224 364 2,208 18
+Deschutes 414 918 8,905 84
+Douglas 603 1,152 5,840 74
+Gilliam 9 21 197 2
+Grant 68 129 625 41
+Harney 34 71 568 26
+Hood River 65 112 1,272 0
+Jackson 637 1,150 11,536 7
+Jefferson 76 141 1,234 14
+Josephine 518 922 4,794 94
+Klamath 313 675 3,022 41
+Lake 58 150 552 11
+Lane 1,045 2,041 31,700 24
+Lincoln 248 524 5,547 55
+Linn 457 860 6,241 19
+Malheur 95 175 899 29
+Marion 816 1,580 21,500 231
+Morrow 56 93 704 10
+Multnomah 1,777 4,026 68,552 655
+Polk 160 339 4,793 4
+Sherman 17 42 256 4
+Tillamook 137 289 3,280 8
+Umatilla 151 280 2,316 0
+Union 133 273 2,181 69
+Wallowa 38 119 669 25
+Wasco 134 357 2,813 23
+Washington 937 1,556 26,471 30
+Wheeler 20 34 153 8
+Yamhill 296 527 5,046 98
+TOTAL 11,933 23,870 271,781 2,161

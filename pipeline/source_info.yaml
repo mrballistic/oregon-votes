@@ -1,0 +1,36 @@
+# What the About page says about each source.
+S1:
+  name: Oregon Secretary of State abstracts of votes
+  url: https://records.sos.state.or.us/ORSOSWebDrawer/
+  years: 1992 to 2026
+  terms: Public record
+S2:
+  name: Voting and Election Science Team precinct maps
+  url: https://dataverse.harvard.edu/dataverse/electionscience
+  years: November 2016, 2018 and 2020
+  terms: See each dataset’s page. VEST, University of Florida and Wichita State University
+S3:
+  name: 2024 Precinct-Level Election Results, The New York Times
+  url: https://github.com/nytimes/presidential-precinct-map-2024
+  years: November 2024, president only
+  terms: NYT Computational Use of Data Agreement, non-commercial use only
+S4:
+  name: UCLA United States Congressional District Shapefiles
+  url: https://cdmaps.polisci.ucla.edu/
+  years: Congressional plan used from 1992 to 2000
+  terms: MIT License. Lewis, DeVine, Pitcher and Martis
+S5:
+  name: US Census Bureau TIGER/Line district boundaries
+  url: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
+  years: All other district plans
+  terms: Public domain
+S6:
+  name: US Census Bureau 2024 cartographic boundaries
+  url: https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+  years: Counties, and the shoreline used to trim the map
+  terms: Public domain
+S7:
+  name: US Census Bureau 2020 Gazetteer, places
+  url: https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html
+  years: City names and locations
+  terms: Public domain

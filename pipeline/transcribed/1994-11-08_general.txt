@@ -1,0 +1,136 @@
+# Typed from the scanned abstract, records.sos.state.or.us record 8411067. Columns are in
+# the order of ballots.yaml, with "Misc." last.
+
+== us-house-1 (page 3, the automatic recount, which replaced the original count)
+Clackamas 8,064 320 211 8,225 2
+Clatsop 6,423 328 301 6,616 25
+Columbia 6,837 610 455 7,972 16
+Multnomah 29,685 835 802 13,253 41
+Washington 60,425 3,781 2,767 68,690 16
+Yamhill 9,713 821 625 16,090 40
+TOTAL 121,147 6,695 5,161 120,846 140
+
+== us-house-2 (page 4)
+Baker 4,151 2,186 219 15
+Crook 3,507 2,560 286 13
+Deschutes 18,467 16,743 1,479 54
+Gilliam 536 317 23 0
+Grant 2,408 832 112 7
+Harney 2,015 771 70 5
+Hood River 2,949 3,466 228 0
+Jackson 34,820 26,632 2,478 26
+Jefferson 2,655 2,171 214 13
+Josephine 15,181 8,282 1,055 33
+Klamath 14,703 5,858 848 29
+Lake 2,357 780 79 0
+Malheur 5,915 2,244 175 7
+Morrow 1,597 1,106 102 0
+Sherman 549 360 33 3
+Umatilla 9,966 7,150 621 4
+Union 5,333 3,928 485 15
+Wallowa 2,350 981 126 9
+Wasco 4,341 4,240 397 8
+Wheeler 455 215 33 0
+TOTAL 134,255 90,822 9,063 241
+
+== us-house-3 (page 5)
+Clackamas 2,214 8,300 511 19,675 3
+Multnomah 11,336 34,911 3,653 141,949 270
+TOTAL 13,550 43,211 4,164 161,624 273
+
+== us-house-4 (page 5)
+Benton 4,403 2,431 14
+Coos 16,148 8,937 55
+Curry 4,541 4,425 23
+Douglas 22,974 15,808 75
+Josephine 1,304 1,090 13
+Lane 89,283 30,869 40
+Linn 20,328 15,387 1
+TOTAL 158,981 78,947 221
+
+== us-house-5 (page 5)
+Benton 9,480 13,625 734 65
+Clackamas 38,398 34,499 2,789 6
+Lincoln 7,502 9,113 824 0
+Marion 49,460 42,228 2,635 214
+Polk 11,844 9,860 604 3
+Tillamook 4,685 4,690 343 15
+TOTAL 121,369 114,015 7,929 303
+
+== governor (pages 9 and 10)
+Baker 0 247 3,608 0 0 0 4,088 0 90 95
+Benton 0 1,233 19,047 0 0 0 10,978 0 637 122
+Clackamas 1 7,187 65,454 0 0 1 54,507 0 1,959 40
+Clatsop 0 669 7,623 0 0 0 5,283 0 214 28
+Columbia 0 1,201 7,905 0 0 1 6,683 0 309 44
+Coos 0 1,133 11,089 6 0 4 12,479 0 522 107
+Crook 0 309 2,211 0 0 0 3,785 0 117 40
+Curry 0 295 3,432 0 0 0 5,236 0 184 25
+Deschutes 0 1,443 17,527 0 0 2 18,067 0 562 56
+Douglas 0 1,450 14,710 4 0 7 22,396 0 643 111
+Gilliam 0 32 412 0 0 0 442 0 12 0
+Grant 0 95 880 0 0 0 2,336 0 45 32
+Harney 0 103 805 0 0 0 1,910 0 30 10
+Hood River 0 353 3,339 0 0 0 2,981 0 92 6
+Jackson 0 2,048 28,075 0 0 3 32,914 0 1,165 29
+Jefferson 0 287 2,146 0 0 0 2,639 0 74 9
+Josephine 0 1,076 9,993 16 0 0 15,510 1 568 85
+Klamath 0 855 6,609 6 0 2 13,805 0 322 67
+Lake 0 85 804 0 0 0 2,308 0 39 18
+Lane 0 5,592 71,383 8 0 60 42,166 0 2,805 83
+Lincoln 0 912 9,791 0 0 0 6,869 0 449 10
+Linn 1 2,561 14,335 0 0 1 19,687 0 682 19
+Malheur 0 159 1,824 0 0 0 6,284 0 98 6
+Marion 3 4,427 43,779 0 0 0 47,065 0 1,135 427
+Morrow 0 162 1,157 0 0 0 1,530 0 43 4
+Multnomah 19 12,377 156,720 0 0 6 68,005 38 3,865 597
+Polk 0 966 10,280 0 0 0 11,424 0 311 10
+Sherman 0 50 411 0 0 0 479 0 18 2
+Tillamook 0 742 5,199 0 0 0 3,899 0 150 18
+Umatilla 0 808 7,189 0 0 1 10,230 0 218 1
+Union 0 404 3,770 0 0 0 5,602 0 163 5
+Wallowa 0 83 874 0 0 0 2,520 0 49 31
+Wasco 0 613 4,692 0 0 1 3,798 0 127 16
+Washington 0 6,874 72,747 0 0 3 56,045 0 2,054 71
+Wheeler 0 32 215 0 0 0 462 0 17 2
+Yamhill 0 1,586 12,048 0 0 0 13,462 0 415 0
+TOTAL 24 58,449 622,083 40 0 92 517,874 39 20,183 2,226
+
+== labor-commissioner (page 11)
+Baker 2,783 3,483 111
+Benton 16,115 13,816 66
+Clackamas 59,418 60,882 5
+Clatsop 7,282 5,585 30
+Columbia 8,496 6,869 44
+Coos 11,464 12,602 57
+Crook 2,645 3,457 16
+Curry 3,757 4,894 15
+Deschutes 15,767 19,765 31
+Douglas 12,518 24,734 93
+Gilliam 395 450 0
+Grant 1,235 1,880 60
+Harney 1,033 1,631 2
+Hood River 3,403 2,983 0
+Jackson 24,779 34,859 4
+Jefferson 2,164 2,816 12
+Josephine 10,086 15,548 55
+Klamath 6,664 14,014 51
+Lake 950 2,077 0
+Lane 48,180 68,167 11
+Lincoln 9,101 7,930 0
+Linn 13,298 21,809 1
+Malheur 2,577 5,144 4
+Marion 41,714 49,785 345
+Morrow 1,371 1,473 1
+Multnomah 146,220 79,561 295
+Polk 9,427 11,908 1
+Sherman 446 461 2
+Tillamook 4,928 4,624 7
+Umatilla 6,902 10,327 0
+Union 3,875 5,500 39
+Wallowa 1,299 1,914 64
+Wasco 4,925 3,836 6
+Washington 64,214 63,166 10
+Wheeler 275 406 1
+Yamhill 11,731 14,213 77
+TOTAL 561,437 582,569 1,516

@@ -1,0 +1,79 @@
+# The first page of record 8411096 is a picture; the rest of that abstract has text.
+
+== president DEM (page 1)
+Baker 844 162
+Benton 9,157 279
+Clackamas 28,329 1,757
+Clatsop 4,079 254
+Columbia 4,065 318
+Coos 5,261 515
+Crook 938 181
+Curry 2,065 209
+Deschutes 9,467 587
+Douglas 7,020 902
+Gilliam 148 20
+Grant 350 98
+Harney 352 123
+Hood River 2,179 85
+Jackson 13,508 805
+Jefferson 1,116 102
+Josephine 5,872 802
+Klamath 2,756 429
+Lake 313 78
+Lane 35,465 1,401
+Lincoln 4,949 266
+Linn 5,867 577
+Malheur 1,005 155
+Marion 15,750 1,225
+Morrow 405 54
+Multnomah 92,845 2,871
+Polk 4,917 220
+Sherman 112 27
+Tillamook 2,830 226
+Umatilla 2,452 272
+Union 1,303 169
+Wallowa 567 91
+Wasco 1,726 129
+Washington 34,762 1,104
+Wheeler 122 35
+Yamhill 6,462 470
+TOTAL 309,358 16,998
+
+== treasurer REP (page 10, where one number is broken in two)
+Baker 99 225
+Benton 337 133
+Clackamas 1,467 1,460
+Clatsop 5 215
+Columbia 178 110
+Coos 61 315
+Crook 132 36
+Curry 212 214
+Deschutes 746 331
+Douglas 600 402
+Gilliam 6 4
+Grant 65 29
+Harney 57 1,319
+Hood River 60 55
+Jackson 663 420
+Jefferson 137 49
+Josephine 368 388
+Klamath 348 191
+Lake 21 20
+Lane 986 526
+Lincoln 110 95
+Linn 414 146
+Malheur 124 61
+Marion 2,088 1,062
+Morrow 15 24
+Multnomah 880 1,278
+Polk 587 155
+Sherman 17 11
+Tillamook 60 54
+Umatilla 171 108
+Union 152 75
+Wallowa 81 28
+Wasco 100 42
+Washington 1,074 1,270
+Wheeler 7 24
+Yamhill 457 462
+TOTAL 12,885 11,337

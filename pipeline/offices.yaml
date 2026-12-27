@@ -1,0 +1,10 @@
+# Office codes in display order. "index" offices are on every ballot in the state, so the
+# charts and the district scores use them.
+- {code: president, name: President, group: President, index: true}
+- {code: governor, name: Governor, group: Governor, index: true}
+- {code: us-senate, name: US Senator, group: US Senator, index: true}
+- {code: us-house, name: US Representative, group: US Representative}
+- {code: secretary-of-state, name: Secretary of State, group: Other statewide}
+- {code: treasurer, name: State Treasurer, group: Other statewide}
+- {code: attorney-general, name: Attorney General, group: Other statewide}
+- {code: labor-commissioner, name: Labor Commissioner, group: Other statewide}

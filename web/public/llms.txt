@@ -1,0 +1,29 @@
+# Oregon Votes Atlas
+
+> Oregon election results from 1992 to 2026 on a 3D map: by county from 1992, by precinct for November 2016, 2018, 2020 and 2024, with estimates for every congressional and legislative district plan used since 1992. Unofficial and nonpartisan. For official results, see the Oregon Secretary of State.
+
+The pages need JavaScript, but every number is in a plain JSON file described below. No key is needed.
+
+## Pages
+
+- [Explore](https://oregonvotes.mrballistic.com/): one contest on the map, with the results and history of any county or precinct
+- [Districts](https://oregonvotes.mrballistic.com/districts): one statewide race counted by one or two district plans, with fairness and compactness scores
+- [Sources and methods](https://oregonvotes.mrballistic.com/about): where the numbers come from and how they were checked
+
+Links restore a view. Explore reads `e` (election), `c` (contest), `g` (`county` or `precinct`), `u` (place) and `ch` (`congress`, `or-senate` or `or-house` lines). For example, Lane County in the 2020 US Senate race: https://oregonvotes.mrballistic.com/?e=2020-11-03_general&c=us-senate&u=41039
+
+## Data
+
+- [manifest.json](https://oregonvotes.mrballistic.com/data/manifest.json): every election, contest, district plan and source. Start here for the ids below.
+- `/data/results/{election}/{contest}/{county|precinct}.json`: votes for each candidate in each place. `units[i]` is a place, `names[i]` its name (precincts only) and `votes[i]` its votes, in the order of `candidates`. Counties are FIPS codes. For example, [2024 President by county](https://oregonvotes.mrballistic.com/data/results/2024-11-05_general/president/county.json).
+- `/data/series/county/{president|governor|us-senate}/{county}.json`: party totals over time
+- `/data/metrics/{plan}/{election}__{contest}.json`: estimated votes by district and the plan's scores
+- [reconciliation.json](https://oregonvotes.mrballistic.com/data/reconciliation.json): these totals beside the official ones
+
+## Before you cite a number
+
+- Each precinct map has its own lines. Precinct ids from different elections do not match, even when the numbers do.
+- The 2024 precinct map has President only, and counts everyone but Harris and Trump as "All other candidates". It comes from The New York Times, for non-commercial use with credit.
+- House districts in county files count only the part of the county inside the district.
+- District figures are estimates of a statewide race inside district lines, not the results of the district's own election. Votes in a split precinct are divided by land area.
+- Say "unofficial" and link to the page you used.

@@ -1,0 +1,117 @@
+# Downloads, by source. source_info.yaml says what each one is.
+urls:
+  # S1: the state's official abstract of votes for each election, named as in ballots.yaml.
+  - {source_id: S1, file: 1992-11-03_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411064/File/document"}
+  - {source_id: S1, file: 1994-11-08_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411067/File/document"}
+  - {source_id: S1, file: 1996-01-30_special.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873546/File/document"}
+  - {source_id: S1, file: 1996-05-21_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6920720/File/document"}
+  - {source_id: S1, file: 1996-11-05_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6937380/File/document"}
+  - {source_id: S1, file: 1998-05-19_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411075/File/document"}
+  - {source_id: S1, file: 1998-11-03_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411074/File/document"}
+  - {source_id: S1, file: 2000-05-16_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411078/File/document"}
+  - {source_id: S1, file: 2000-11-07_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6920724/File/document"}
+  - {source_id: S1, file: 2002-05-21_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873551/File/document"}
+  - {source_id: S1, file: 2002-11-05_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411079/File/document"}
+  - {source_id: S1, file: 2004-05-18_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873505/File/document"}
+  - {source_id: S1, file: 2004-11-02_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873503/File/document"}
+  - {source_id: S1, file: 2006-05-16_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873574/File/document"}
+  - {source_id: S1, file: 2006-11-07_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873552/File/document"}
+  - {source_id: S1, file: 2008-05-20_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873621/File/document"}
+  - {source_id: S1, file: 2008-11-04_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873598/File/document"}
+  - {source_id: S1, file: 2010-05-18_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411093/File/document"}
+  - {source_id: S1, file: 2010-11-02_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411091/File/document"}
+  - {source_id: S1, file: 2011-11-08_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873687/File/document"}
+  - {source_id: S1, file: 2012-01-31_special.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873732/File/document"}
+  - {source_id: S1, file: 2012-05-15_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411096/File/document"}
+  - {source_id: S1, file: 2012-11-06_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411095/File/document"}
+  - {source_id: S1, file: 2014-05-20_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873756/File/document"}
+  - {source_id: S1, file: 2014-11-04_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873735/File/document"}
+  - {source_id: S1, file: 2016-05-17_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873801/File/document"}
+  - {source_id: S1, file: 2016-11-08_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873777/File/document"}
+  - {source_id: S1, file: 2018-05-15_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411102/File/document"}
+  - {source_id: S1, file: 2018-11-06_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/6873825/File/document"}
+  - {source_id: S1, file: 2020-05-19_primary.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411104/File/document"}
+  - {source_id: S1, file: 2020-11-03_general.pdf,
+     url: "https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411103/File/document"}
+  - {source_id: S1, file: 2022-05-17_primary.pdf,
+     url: "https://web.archive.org/web/20220624155208id_/https://sos.oregon.gov/elections/Documents/results/may-primary-2022.pdf"}
+  - {source_id: S1, file: 2022-11-08_general.pdf,
+     url: "https://web.archive.org/web/20251229121939id_/https://sos.oregon.gov/elections/Documents/results/november-general-2022.pdf"}
+  - {source_id: S1, file: 2024-05-21_primary.pdf,
+     url: "https://web.archive.org/web/20251112172734id_/https://sos.oregon.gov/elections/Documents/results/may-primary-2024-results.pdf"}
+  - {source_id: S1, file: 2024-11-05_general.pdf,
+     url: "https://web.archive.org/web/20241212212240id_/https://sos.oregon.gov/elections/Documents/results/november-general-2024-results.pdf"}
+  - {source_id: S1, file: 2026-05-19_primary.pdf,
+     url: "https://sos.oregon.gov/elections/Documents/statistics/2026-May-Primary-Election-Official-Results.pdf"}
+  - {source_id: S1, file: 2026-11-03_general.pdf,
+     url: "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf"}
+  # S3: president by precinct in 2024.
+  - {source_id: S3, file: or_2024.geojson.gz,
+     url: "https://int.nyt.com/newsgraphics/elections/map-data/2024/national/OR-precincts-with-results.geojson.gz"}
+  # S4 and S5: district plans.
+  - {source_id: S4, file: CD1992.zip,
+     url: "https://cdmaps.polisci.ucla.edu/shp/districts103.zip"}
+  - {source_id: S5, file: CD2002.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2010/CD/111/tl_2010_41_cd111.zip"}
+  - {source_id: S5, file: CD2012.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2016/CD/tl_2016_us_cd115.zip"}
+  - {source_id: S5, file: CD2022.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2024/CD/tl_2024_41_cd119.zip"}
+  - {source_id: S5, file: SD1992.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2010/SLDU/2000/tl_2010_41_sldu00.zip"}
+  - {source_id: S5, file: SD2002.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2010/SLDU/2010/tl_2010_41_sldu10.zip"}
+  - {source_id: S5, file: SD2012.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2016/SLDU/tl_2016_41_sldu.zip"}
+  - {source_id: S5, file: SD2022.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2024/SLDU/tl_2024_41_sldu.zip"}
+  - {source_id: S5, file: HD1992.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2010/SLDL/2000/tl_2010_41_sldl00.zip"}
+  - {source_id: S5, file: HD2002.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2010/SLDL/2010/tl_2010_41_sldl10.zip"}
+  - {source_id: S5, file: HD2012.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2016/SLDL/tl_2016_41_sldl.zip"}
+  - {source_id: S5, file: HD2022.zip,
+     url: "https://www2.census.gov/geo/tiger/TIGER2024/SLDL/tl_2024_41_sldl.zip"}
+  - {source_id: S6, file: counties.zip,
+     url: "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip"}
+  - {source_id: S6, file: states.zip,
+     url: "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip"}
+  - {source_id: S7, file: places.txt,
+     url: "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_gaz_place_41.txt"}
+
+# S2: Harvard Dataverse lets only a person download, so these are saved by hand.
+by_hand:
+  - {source_id: S2, file: or_2016.zip, url: "https://doi.org/10.7910/DVN/NH5S2I"}
+  - {source_id: S2, file: or_2018.zip, url: "https://doi.org/10.7910/DVN/UBKYRU"}
+  - {source_id: S2, file: or_2020.zip, url: "https://doi.org/10.7910/DVN/K7760H"}

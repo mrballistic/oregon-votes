@@ -1,0 +1,348 @@
+# From the text of record 6920720, which prints the two parties side by side. The
+# senate tables are laid out normally and are read from the document itself.
+
+== us-house-1 DEM
+Clackamas 2,910 6
+Clatsop 3,091 104
+Columbia 4,253 181
+Multnomah 12,626 183
+Washington 20,214 47
+Yamhill 4,799 165
+TOTAL 47,893 686
+
+== us-house-1 REP
+Clackamas 1,180 831 151 270 1,003 1,489 0
+Clatsop 1,032 358 159 53 594 922 14
+Columbia 653 456 249 73 370 1,270 10
+Multnomah 1,842 1,529 312 230 1,712 1,975 33
+Washington 7,725 4,615 5,050 875 5,362 11,755 7
+Yamhill 1,168 2,706 454 72 1,139 2,246 8
+TOTAL 13,600 10,495 6,375 1,573 10,180 19,657 72
+
+== us-house-2 DEM
+Baker 1,111 121 29
+Crook 1,066 149 14
+Deschutes 6,959 793 35
+Gilliam 224 37 13
+Grant 603 81 31
+Harney 635 108 31
+Hood River 1,287 237 13
+Jackson 9,119 1,336 8
+Jefferson 1,103 156 14
+Josephine 3,670 568 55
+Klamath 3,886 599 45
+Lake 578 101 3
+Malheur 1,245 333 27
+Morrow 478 65 4
+Sherman 202 42 4
+Umatilla 2,918 433 3
+Union 1,802 324 0
+Wallowa 695 73 37
+Wasco 1,623 254 26
+Wheeler 162 36 2
+TOTAL 39,366 5,846 394
+
+== us-house-2 REP
+Baker 1,124 108
+Crook 656 210
+Deschutes 3,149 1,590
+Gilliam 152 32
+Grant 737 74
+Harney 877 88
+Hood River 667 495
+Jackson 6,764 622
+Jefferson 683 206
+Josephine 3,879 897
+Klamath 3,818 685
+Lake 678 40
+Malheur 2,334 220
+Morrow 355 66
+Sherman 161 82
+Umatilla 2,354 295
+Union 1,520 246
+Wallowa 721 284
+Wasco 733 680
+Wheeler 166 22
+TOTAL 31,528 6,942
+
+== us-house-3 DEM
+Clackamas 5,601 1,578 3
+Multnomah 45,146 12,234 530
+TOTAL 50,747 13,812 533
+
+== us-house-3 REP
+Clackamas 4,188 64
+Multnomah 18,746 1,675
+TOTAL 22,934 1,739
+
+== us-house-4 DEM
+Benton 1,339 14
+Coos 7,336 99
+Curry 2,749 31
+Douglas 8,196 134
+Josephine 498 8
+Lane 36,986 13
+Linn 5,902 10
+TOTAL 63,006 309
+
+== us-house-4 REP
+Benton 239 812 16
+Coos 803 3,462 79
+Curry 569 1,928 92
+Douglas 1,646 6,786 86
+Josephine 112 511 5
+Lane 4,753 14,062 9
+Linn 1,563 4,308 11
+TOTAL 9,685 31,869 298
+
+== us-house-5 DEM
+Benton 869 2,627 899 28
+Clackamas 2,733 11,017 2,615 7
+Lincoln 1,413 2,422 1,331 36
+Marion 7,837 8,550 4,874 184
+Polk 1,379 1,559 994 3
+Tillamook 668 1,755 748 13
+TOTAL 14,899 27,930 11,461 271
+
+== us-house-5 REP
+Benton 2,964 863 365 32
+Clackamas 12,916 2,477 1,212 9
+Lincoln 3,215 804 355 35
+Marion 20,666 4,219 2,236 222
+Polk 4,492 781 393 5
+Tillamook 2,065 336 151 13
+TOTAL 46,318 9,480 4,712 316
+
+== secretary-of-state DEM
+Baker 1,241 10
+Benton 5,790 26
+Clackamas 22,455 4
+Clatsop 3,114 23
+Columbia 4,404 39
+Coos 6,522 74
+Crook 1,154 9
+Curry 2,486 24
+Deschutes 6,894 28
+Douglas 7,296 77
+Gilliam 283 1
+Grant 703 18
+Harney 787 12
+Hood River 1,650 6
+Jackson 10,629 4
+Jefferson 1,185 9
+Josephine 4,505 62
+Klamath 4,185 93
+Lake 609 0
+Lane 29,591 6
+Lincoln 4,920 48
+Linn 6,635 5
+Malheur 1,530 19
+Marion 21,148 221
+Morrow 571 3
+Multnomah 60,579 654
+Polk 3,818 1
+Sherman 267 3
+Tillamook 3,006 6
+Umatilla 3,349 0
+Union 2,234 0
+Wallowa 825 17
+Wasco 1,899 14
+Washington 22,990 11
+Wheeler 208 3
+Yamhill 5,015 44
+TOTAL 254,477 1,574
+
+== secretary-of-state REP
+Baker 902 389 10
+Benton 3,263 1,138 44
+Clackamas 15,503 6,247 19
+Clatsop 1,527 738 47
+Columbia 1,601 816 44
+Coos 2,725 1,346 45
+Crook 620 370 26
+Curry 1,609 812 47
+Deschutes 4,400 2,449 67
+Douglas 5,273 3,001 62
+Gilliam 112 95 0
+Grant 527 282 21
+Harney 480 300 20
+Hood River 725 609 14
+Jackson 7,787 4,596 9
+Jefferson 700 509 12
+Josephine 4,538 2,156 84
+Klamath 3,366 1,778 87
+Lake 504 289 0
+Lane 12,998 5,922 3
+Lincoln 2,981 800 44
+Linn 4,064 1,903 6
+Malheur 1,628 1,012 23
+Marion 15,623 6,345 386
+Morrow 273 220 14
+Multnomah 17,855 7,541 511
+Polk 3,124 1,315 5
+Sherman 143 122 7
+Tillamook 1,431 584 20
+Umatilla 1,896 1,714 0
+Union 1,298 873 0
+Wallowa 589 343 25
+Wasco 933 578 18
+Washington 19,651 6,382 21
+Wheeler 135 79 6
+Yamhill 4,048 1,618 57
+TOTAL 144,832 65,271 1,804
+
+== treasurer DEM
+Baker 1,199 18
+Benton 5,545 18
+Clackamas 20,242 1
+Clatsop 2,989 21
+Columbia 4,280 38
+Coos 6,428 76
+Crook 1,082 23
+Curry 2,388 20
+Deschutes 6,741 61
+Douglas 7,140 77
+Gilliam 268 3
+Grant 720 23
+Harney 789 16
+Hood River 1,601 13
+Jackson 10,212 3
+Jefferson 1,162 20
+Josephine 4,418 61
+Klamath 4,038 88
+Lake 613 4
+Lane 28,361 3
+Lincoln 4,862 36
+Linn 6,507 5
+Malheur 1,503 15
+Marion 20,985 216
+Morrow 562 1
+Multnomah 57,012 601
+Polk 3,817 2
+Sherman 260 13
+Tillamook 2,947 8
+Umatilla 3,281 0
+Union 2,212 0
+Wallowa 793 22
+Wasco 1,837 15
+Washington 21,898 8
+Wheeler 209 3
+Yamhill 4,799 42
+TOTAL 243,700 1,574
+
+== treasurer REP
+Baker 1,370 10
+Benton 4,503 36
+Clackamas 20,039 20
+Clatsop 2,233 32
+Columbia 2,340 39
+Coos 4,426 54
+Crook 1,258 20
+Curry 2,523 57
+Deschutes 9,109 86
+Douglas 8,136 105
+Gilliam 263 0
+Grant 858 19
+Harney 892 21
+Hood River 1,413 0
+Jackson 11,605 7
+Jefferson 1,576 19
+Josephine 6,337 152
+Klamath 5,078 130
+Lake 787 4
+Lane 18,315 5
+Lincoln 3,465 61
+Linn 5,847 9
+Malheur 2,678 25
+Marion 21,846 475
+Morrow 560 5
+Multnomah 24,248 635
+Polk 4,432 4
+Sherman 362 7
+Tillamook 1,878 22
+Umatilla 3,744 0
+Union 2,295 0
+Wallowa 1,007 20
+Wasco 1,724 20
+Washington 23,934 18
+Wheeler 251 3
+Yamhill 5,564 73
+TOTAL 206,896 2,193
+
+== attorney-general DEM
+Baker 477 733 4
+Benton 1,468 4,177 21
+Clackamas 8,996 14,275 1
+Clatsop 1,107 1,844 15
+Columbia 1,702 2,693 25
+Coos 2,350 4,164 48
+Crook 334 914 3
+Curry 1,130 1,348 14
+Deschutes 2,522 4,157 13
+Douglas 2,936 4,362 44
+Gilliam 101 168 1
+Grant 302 394 13
+Harney 292 485 7
+Hood River 610 1,016 2
+Jackson 4,490 6,842 1
+Jefferson 468 755 4
+Josephine 2,257 2,508 29
+Klamath 1,967 2,351 50
+Lake 270 387 0
+Lane 10,006 20,694 8
+Lincoln 2,260 2,925 24
+Linn 3,003 3,820 5
+Malheur 737 785 13
+Marion 12,267 10,509 93
+Morrow 204 335 2
+Multnomah 17,220 45,864 363
+Polk 2,143 2,027 2
+Sherman 118 144 4
+Tillamook 1,204 1,899 8
+Umatilla 1,406 1,990 0
+Union 880 1,275 0
+Wallowa 314 473 13
+Wasco 839 1,154 6
+Washington 8,859 15,570 8
+Wheeler 68 137 0
+Yamhill 2,082 2,857 25
+TOTAL 97,389 166,031 869
+
+== attorney-general REP
+Baker 1,232 13
+Benton 4,153 53
+Clackamas 18,284 22
+Clatsop 2,068 46
+Columbia 2,258 49
+Coos 3,936 67
+Crook 914 62
+Curry 2,268 69
+Deschutes 6,835 102
+Douglas 7,470 122
+Gilliam 217 2
+Grant 762 18
+Harney 744 16
+Hood River 1,209 0
+Jackson 11,279 18
+Jefferson 1,220 17
+Josephine 6,053 146
+Klamath 4,845 146
+Lake 724 0
+Lane 17,159 8
+Lincoln 3,181 69
+Linn 5,564 8
+Malheur 2,564 26
+Marion 20,596 711
+Morrow 480 10
+Multnomah 22,444 865
+Polk 4,192 23
+Sherman 249 6
+Tillamook 1,701 25
+Umatilla 3,348 0
+Union 2,083 0
+Wallowa 902 19
+Wasco 1,396 21
+Washington 22,904 38
+Wheeler 197 7
+Yamhill 5,186 78
+TOTAL 190,617 2,882

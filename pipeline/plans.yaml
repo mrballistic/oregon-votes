@@ -1,0 +1,14 @@
+# District plans and the general elections that used them. Oregon draws lines once a decade
+# and numbers its plans nowhere, so each is named after the first election it was used in.
+- {id: CD1992, chamber: congress, first_year: 1992, last_year: 2000, source: S4}
+- {id: CD2002, chamber: congress, first_year: 2002, last_year: 2010, source: S5}
+- {id: CD2012, chamber: congress, first_year: 2012, last_year: 2020, source: S5}
+- {id: CD2022, chamber: congress, first_year: 2022, last_year: 2026, source: S5}
+- {id: SD1992, chamber: or-senate, first_year: 1992, last_year: 2000, source: S5}
+- {id: SD2002, chamber: or-senate, first_year: 2002, last_year: 2010, source: S5}
+- {id: SD2012, chamber: or-senate, first_year: 2012, last_year: 2020, source: S5}
+- {id: SD2022, chamber: or-senate, first_year: 2022, last_year: 2026, source: S5}
+- {id: HD1992, chamber: or-house, first_year: 1992, last_year: 2000, source: S5}
+- {id: HD2002, chamber: or-house, first_year: 2002, last_year: 2010, source: S5}
+- {id: HD2012, chamber: or-house, first_year: 2012, last_year: 2020, source: S5}
+- {id: HD2022, chamber: or-house, first_year: 2022, last_year: 2026, source: S5}

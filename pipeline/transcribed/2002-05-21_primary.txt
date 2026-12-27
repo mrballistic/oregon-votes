@@ -1,0 +1,25 @@
+# This table breaks across pages 3 and 4 in the middle of a row. The other races are read
+# from the abstract itself, record 6873551.
+
+== us-house-2 REP (pages 3 and 4)
+Baker 2,622 12
+Crook 2,061 20
+Deschutes 13,724 98
+Gilliam 336 3
+Grant 1,106 8
+Harney 1,184 5
+Hood River 1,896 14
+Jackson 20,812 205
+Jefferson 1,856 11
+Josephine 7,677 65
+Klamath 7,316 45
+Lake 1,374 0
+Malheur 2,812 13
+Morrow 728 3
+Sherman 333 2
+Umatilla 4,993 0
+Union 3,174 14
+Wallowa 1,425 3
+Wasco 2,494 17
+Wheeler 224 4
+TOTAL 78,147 542
