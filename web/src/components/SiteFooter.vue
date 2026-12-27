@@ -9,6 +9,7 @@ const REPO = 'https://github.com/mrballistic/oregon-votes'
   <footer class="foot">
     <p>© {{ year }} Todd Greco</p>
     <p><a :href="commit ? `${REPO}/commit/${commit}` : REPO">Version {{ version }}, build {{ number }}</a></p>
+    <p><a href="https://texasvotes.mrballistic.com/">Texas Votes Atlas</a></p>
     <nav aria-label="Policies">
       <router-link to="/privacy">Privacy</router-link>
       <router-link to="/terms">Terms</router-link>

@@ -1,7 +1,7 @@
 {
   "name": "oregon-votes-web",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Todd Greco <mrballistic@gmail.com>",
   "type": "module",
   "engines": {
